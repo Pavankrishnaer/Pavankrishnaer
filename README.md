@@ -1,20 +1,77 @@
-# 💫 About Me:
-<h1 Hi 👋, I'm Pavankrishna<br><br>Certified Software Tester with 7+ years of test automation experience...</h1><br><br>🌱 I’m currently mastering a new tool: Tricentis Tosca<br><br>💬 Ask me about: ISTQB, Software Testing, Test Automation<br><br>📫 How to reach me: pavankrishnaer@gmail.com<br><br>📝 I'm Certified ISTQB(CTFL, TAE v2.0, TM v3.0, MBT), Ranorex Studio
+# Hi, I'm Pavankrishna 👋
 
+**Junior Cloud Engineer | AWS re/Start @ neuefische | Hannover, Germany 🇩🇪**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Pavankrishnaer) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pavankrishnaer@gmail.com) 
+Transitioning from 8+ years in QA automation into cloud infrastructure. Currently building on AWS - deploying, automating, and breaking things on purpose. C1 Deutsch · C2 English.
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Power Platform](https://img.shields.io/badge/power_Platform-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-A376DA?style=for-the-badge&logoColor=black) ![Ranorex Studio](https://img.shields.io/badge/Ranorex_Studio-F2113B?style=for-the-badge&logo=powerbi&logoColor=black) ![Selenium](https://img.shields.io/badge/Selenium-42B02A?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=powerbi&logoColor=black) ![Tricentis Tosca](https://img.shields.io/badge/Tricentis_Tosca-004C97?style=for-the-badge&logo=powerbi&logoColor=black)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Pavankrishnaer) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pavankrishnaer@gmail.com)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Pavankrishnaer&theme=default&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Pavankrishnaer&theme=default&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pavankrishnaer&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+---
+
+## 🌱 What I'm working on
+
+- AWS re/Start Bootcamp @ neuefische (Jan - May 2026)
+- Capstone: Clothing e-commerce platform on AWS (EC2 · S3 · RDS · CloudFront · ALB)
+- Preparing for AWS Certified Cloud Practitioner (CLF-C02)
+
+---
+
+## ☁️ AWS Services
+
+![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazon-ec2&logoColor=232F3E)
+![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazon-s3&logoColor=white)
+![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge&logo=aws-lambda&logoColor=232F3E)
+![RDS](https://img.shields.io/badge/RDS-527FFF?style=for-the-badge&logo=amazon-rds&logoColor=white)
+![CloudFront](https://img.shields.io/badge/CloudFront-FF9900?style=for-the-badge&logo=amazon-cloudfront&logoColor=232F3E)
+![IAM](https://img.shields.io/badge/IAM-DD344C?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![VPC](https://img.shields.io/badge/VPC-8C4FFF?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![SNS](https://img.shields.io/badge/SNS-FF4F8B?style=for-the-badge&logo=amazon-sns&logoColor=white)
+![ALB](https://img.shields.io/badge/ALB_+_Auto_Scaling-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=232F3E)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-E7157B?style=for-the-badge&logo=amazon-cloudwatch&logoColor=white)
+
+---
+
+## 💻 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=333)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-4c00b0?style=for-the-badge&logo=amazon-cloudwatch&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0A0FFF?style=for-the-badge&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172BF4?style=for-the-badge&logo=confluence&logoColor=white)
+
+---
+
+## 🚀 Capstone Project
+
+**Clothing E-Commerce Platform on AWS**
+> EC2 · S3 · RDS · CloudFront · ALB · Auto Scaling · IAM · AWS CLI — deployed and automated from scratch
+
+---
+
+## 🏅 Certifications
+
+- 🔄 AWS Certified Cloud Practitioner (CLF-C02) — *in preparation*
+- ✅ ISTQB Advanced Level - Test Automation Engineer v2.0
+- ✅ ISTQB Advanced Level – Test Management v3.0
+- ✅ Professional Scrum Master I (PSM I)
+
+---
+
+## 💬 Ask me about
+
+AWS infrastructure · CI/CD pipelines · Test automation · Getting into cloud from a QA background · Life in Germany 🇩🇪
+
+---
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
+
 [![](https://visitcount.itsvg.in/api?id=Pavankrishnaer&icon=0&color=0)](https://visitcount.itsvg.in)
